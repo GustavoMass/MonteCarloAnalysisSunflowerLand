@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-01",
  "season": "autumn",
  "board": [
   {
@@ -144,7 +144,7 @@
    "label": "Crude Doll",
    "category": "Other",
    "tickets": 30,
-   "done": false
+   "done": true
   },
   {
    "label": "Giant Orange",
