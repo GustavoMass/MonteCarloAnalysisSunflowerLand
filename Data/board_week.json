@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-01",
+ "fetched": "2026-12-02",
  "season": "autumn",
  "board": [
   {
    "label": "Purple Pansy",
    "category": "Flowers",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "White Pansy",
@@ -150,7 +150,7 @@
    "label": "Giant Orange",
    "category": "Other",
    "tickets": 7,
-   "done": false
+   "done": true
   },
   {
    "label": "Giant Banana",
@@ -162,7 +162,7 @@
    "label": "Giant Apple",
    "category": "Other",
    "tickets": 14,
-   "done": false
+   "done": true
   }
  ]
 }
