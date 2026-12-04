@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "season": "autumn",
  "board": [
   {
@@ -12,13 +12,13 @@
    "label": "White Pansy",
    "category": "Flowers",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Red Clover",
    "category": "Flowers",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "Yellow Lotus",
