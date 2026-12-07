@@ -1,35 +1,59 @@
 {
- "fetched": "2026-12-04",
- "season": "autumn",
+ "fetched": "2026-12-07",
+ "season": "winter",
  "board": [
+  {
+   "label": "White Lotus",
+   "category": "Flowers",
+   "tickets": 5,
+   "done": false
+  },
+  {
+   "label": "Yellow Balloon Flower",
+   "category": "Flowers",
+   "tickets": 8,
+   "done": false
+  },
+  {
+   "label": "Purple Lotus",
+   "category": "Flowers",
+   "tickets": 12,
+   "done": false
+  },
   {
    "label": "Purple Pansy",
    "category": "Flowers",
    "tickets": 3,
-   "done": true
+   "done": false
   },
   {
-   "label": "White Pansy",
+   "label": "Yellow Edelweiss",
    "category": "Flowers",
    "tickets": 3,
+   "done": false
+  },
+  {
+   "label": "Trout",
+   "category": "Other",
+   "tickets": 4,
    "done": true
   },
   {
-   "label": "Red Clover",
-   "category": "Flowers",
-   "tickets": 6,
+   "label": "Blue Marlin",
+   "category": "Other",
+   "tickets": 2,
    "done": true
   },
   {
-   "label": "Yellow Lotus",
-   "category": "Flowers",
-   "tickets": 6,
+   "label": "Squid",
+   "category": "Other",
+   "tickets": 11,
    "done": true
   },
   {
-   "label": "Red Lotus",
-   "category": "Flowers",
-   "tickets": 5,
+   "label": "Angelfish",
+   "category": "Other",
+   "tickets": 2,
    "done": true
   },
   {
@@ -39,69 +63,39 @@
    "done": true
   },
   {
-   "label": "Napoleanfish",
-   "category": "Other",
-   "tickets": 2,
-   "done": true
-  },
-  {
-   "label": "Rock Blackfish",
-   "category": "Other",
-   "tickets": 4,
-   "done": true
-  },
-  {
-   "label": "Moray Eel",
-   "category": "Other",
-   "tickets": 1,
-   "done": true
-  },
-  {
-   "label": "Oarfish",
-   "category": "Other",
-   "tickets": 2,
-   "done": true
-  },
-  {
    "label": "Isopod",
    "category": "Other",
    "tickets": 5,
-   "done": true
+   "done": false
   },
   {
-   "label": "Blue Crab",
+   "label": "Shrimp",
    "category": "Other",
-   "tickets": 12,
-   "done": true
+   "tickets": 20,
+   "done": false
   },
   {
-   "label": "Sea Snail",
+   "label": "Barnacle",
    "category": "Other",
-   "tickets": 12,
-   "done": true
-  },
-  {
-   "label": "White Carrot",
-   "category": "Other",
-   "tickets": 3,
-   "done": true
-  },
-  {
-   "label": "Warty Goblin Pumpkin",
-   "category": "Other",
-   "tickets": 4,
+   "tickets": 5,
    "done": true
   },
   {
    "label": "Adirondack Potato",
    "category": "Other",
    "tickets": 6,
-   "done": true
+   "done": false
   },
   {
-   "label": "Obsidian",
+   "label": "Warty Goblin Pumpkin",
    "category": "Other",
-   "tickets": 40,
+   "tickets": 4,
+   "done": false
+  },
+  {
+   "label": "White Carrot",
+   "category": "Other",
+   "tickets": 3,
    "done": false
   },
   {
@@ -113,11 +107,29 @@
   {
    "label": "Obsidian",
    "category": "Other",
-   "tickets": 45,
+   "tickets": 35,
    "done": false
   },
   {
-   "label": "Wooly Doll",
+   "label": "Obsidian",
+   "category": "Other",
+   "tickets": 35,
+   "done": false
+  },
+  {
+   "label": "Buzz Doll",
+   "category": "Other",
+   "tickets": 25,
+   "done": false
+  },
+  {
+   "label": "Gilded Doll",
+   "category": "Other",
+   "tickets": 20,
+   "done": false
+  },
+  {
+   "label": "Moo Doll",
    "category": "Other",
    "tickets": 20,
    "done": true
@@ -129,28 +141,16 @@
    "done": false
   },
   {
-   "label": "Juicy Doll",
+   "label": "Harvest Doll",
    "category": "Other",
    "tickets": 15,
-   "done": true
-  },
-  {
-   "label": "Moo Doll",
-   "category": "Other",
-   "tickets": 20,
-   "done": true
-  },
-  {
-   "label": "Crude Doll",
-   "category": "Other",
-   "tickets": 30,
    "done": true
   },
   {
    "label": "Giant Orange",
    "category": "Other",
    "tickets": 7,
-   "done": true
+   "done": false
   },
   {
    "label": "Giant Banana",
@@ -162,7 +162,7 @@
    "label": "Giant Apple",
    "category": "Other",
    "tickets": 14,
-   "done": true
+   "done": false
   }
  ]
 }
