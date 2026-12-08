@@ -210,15 +210,15 @@ class FlowerStockTest(unittest.TestCase):
                 "flower_beds": [{"name": "Red Edelweiss", "planted_at": 1}], "chores": [], "activity": {}}
         fl["seeds"] = {"Edelweiss Seed": {"days": 3, "seasons": ["winter"]},
                        "Bloom Seed": {"days": 2, "seasons": ["spring", "summer", "autumn", "winter"]}}
-        out = flowerplan.needs(farm, fl, {}, 1000, prio={"guria": ["Red Balloon Flower"], "guria_each": 2,
+        out = flowerplan.needs(farm, fl, {}, 1000, prio={"delivery_stock": ["Red Balloon Flower"], "delivery_each": 2,
                                                           "seasonal_each": 2, "every_each": 2})
         tier = lambda t, f: next(m for m in out if m["tier"] == t and m["flower"] == f)   # noqa: E731
         self.assertEqual(tier(1, "Red Edelweiss")["count"], 0)   # held one goes to Raven
-        self.assertEqual(tier(3, "Red Edelweiss")["count"], 0)   # growing one is the 1st seasonal
-        self.assertEqual(tier(5, "Red Edelweiss")["count"], 1)   # 2nd seasonal still to plant, after the doll
-        self.assertEqual(tier(3, "Red Balloon Flower")["count"], 0)
-        self.assertEqual(tier(8, "Red Balloon Flower")["count"], 1)  # 3 held: 2 kept for Guria, 1 here
-        self.assertEqual(tier(8, "Red Edelweiss")["count"], 2)
+        self.assertEqual(tier(4, "Red Edelweiss")["count"], 0)   # growing one is the 1st seasonal
+        self.assertEqual(tier(6, "Red Edelweiss")["count"], 1)   # 2nd seasonal still to plant, after the doll
+        self.assertEqual(tier(2, "Red Balloon Flower")["count"], 0)
+        self.assertEqual(tier(9, "Red Balloon Flower")["count"], 1)  # 3 held: 2 kept as delivery stock, 1 here
+        self.assertEqual(tier(9, "Red Edelweiss")["count"], 2)
 
 
 class GrowthTest(unittest.TestCase):
