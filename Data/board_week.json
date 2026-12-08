@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "season": "winter",
  "board": [
   {
    "label": "White Lotus",
    "category": "Flowers",
    "tickets": 5,
-   "done": false
+   "done": true
   },
   {
    "label": "Yellow Balloon Flower",
@@ -24,13 +24,13 @@
    "label": "Purple Pansy",
    "category": "Flowers",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Yellow Edelweiss",
    "category": "Flowers",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Trout",
@@ -66,13 +66,13 @@
    "label": "Isopod",
    "category": "Other",
    "tickets": 5,
-   "done": false
+   "done": true
   },
   {
    "label": "Shrimp",
    "category": "Other",
    "tickets": 20,
-   "done": false
+   "done": true
   },
   {
    "label": "Barnacle",
@@ -84,19 +84,19 @@
    "label": "Adirondack Potato",
    "category": "Other",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "Warty Goblin Pumpkin",
    "category": "Other",
    "tickets": 4,
-   "done": false
+   "done": true
   },
   {
    "label": "White Carrot",
    "category": "Other",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Obsidian",
@@ -120,13 +120,13 @@
    "label": "Buzz Doll",
    "category": "Other",
    "tickets": 25,
-   "done": false
+   "done": true
   },
   {
    "label": "Gilded Doll",
    "category": "Other",
    "tickets": 20,
-   "done": false
+   "done": true
   },
   {
    "label": "Moo Doll",
