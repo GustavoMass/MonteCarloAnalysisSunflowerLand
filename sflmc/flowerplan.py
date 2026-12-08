@@ -13,10 +13,11 @@ Game rules (sunflower-land):
 Planner rules:
   * You plant and harvest only while awake. One flower per bed at a time.
   * Goals come in strict tiers (needs() builds them, config flower_priorities):
-    1 weekly board + delivery orders, 2 a parent for every flower that takes
-    more than 5 days, 3 two of Guria's flowers and one of every seasonal one,
-    4 Bloom Doll, 5 a second of every seasonal flower, 6 "Grow ..." chores,
-    7 Floral Bed, 8 two of every flower.
+    1 weekly board + delivery orders, 2 delivery stock (flowers Raven, Guria and
+    the goblins ask for often, kept in hand so an order is delivered the day it
+    opens), 3 a parent for every flower that takes more than 5 days, 4 one of
+    every seasonal flower, 5 Bloom Doll, 6 a second of every seasonal flower,
+    7 "Grow ..." chores, 8 Floral Bed, 9 two of every flower.
     A free bed always takes the best tier it can start; tiers may be met in part.
   * Goal progress counts flowers that exist (held + growing), handed out tier by
     tier. A flower grown only to be crossed into another counts toward nothing.
@@ -34,9 +35,10 @@ from itertools import combinations
 SEASONS = ["spring", "summer", "autumn", "winter"]
 H = 3600 * 1000
 DAY = 24 * H
-TIER_BASE = {1: 200, 2: 180, 3: 160, 4: 140, 5: 120, 6: 100, 7: 80, 8: 60}
-TIER_NAME = {1: "board + orders", 2: "parents for 5+ day flowers", 3: "Guria + 1 of each seasonal",
-             4: "Bloom Doll", 5: "2nd of each seasonal", 6: "weekly chores", 7: "Floral Bed", 8: "2 of every flower"}
+TIER_BASE = {1: 200, 2: 190, 3: 180, 4: 160, 5: 140, 6: 120, 7: 100, 8: 80, 9: 60}
+TIER_NAME = {1: "board + orders", 2: "delivery stock", 3: "parents for 5+ day flowers", 4: "1 of each seasonal",
+             5: "Bloom Doll", 6: "2nd of each seasonal", 7: "weekly chores", 8: "Floral Bed", 9: "2 of every flower"}
+CHORE_TIER = 7
 SKILL_MULT = {"Blooming Boost": [0.9, 0.875, 0.85], "Flower Power": [0.8, 0.7, 0.6], "Flowery Abode": [1.5, 1.6, 1.7]}
 
 
@@ -414,7 +416,10 @@ def needs(farm, flowers, board, now_ms, ticket="Duende Cap", prio=None):
                 why.setdefault(item, []).append(f"{o['from'].title()} order")
     for f, q in owe.items():
         add(1, f, q, " + ".join(why[f]), kind="deliver", deadline=by)
-    # 2: one parent for every flower whose whole path takes more than N days (flowers.json)
+    # 2: delivery stock, refilled as orders use it (tier 1 takes held flowers first)
+    for f in prio.get("delivery_stock", []):
+        add(2, f, prio.get("delivery_each", 2), "delivery stock")
+    # 3: one parent for every flower whose whole path takes more than N days (flowers.json)
     over = prio.get("parents_over_days", 5)
     parents = {}
     for x, d in fl.items():
@@ -425,22 +430,20 @@ def needs(farm, flowers, board, now_ms, ticket="Duende Cap", prio=None):
         if par in fl:
             parents.setdefault(par, []).append(x)
     for par, xs in sorted(parents.items()):
-        add(2, par, 1, "parent for " + ", ".join(xs[:3]) + ("…" if len(xs) > 3 else ""))
-    # 3: Guria's flowers and one of every seasonal one
-    for f in prio.get("guria", []):
-        add(3, f, prio.get("guria_each", 2), "Guria asks for it")
+        add(3, par, 1, "parent for " + ", ".join(xs[:3]) + ("…" if len(xs) > 3 else ""))
+    # 4: one of every seasonal flower
     seeds = flowers.get("seeds", {})
     seasonal = [f for f in sorted(fl) if len(seeds.get(fl[f].get("seed"), {}).get("seasons", [1, 2])) == 1]
     first = min(prio.get("seasonal_first", 1), prio.get("seasonal_each", 2))
     for f in seasonal:
-        add(3, f, first, f"seasonal ({seeds[fl[f]['seed']]['seasons'][0]})")
-    # 4: Bloom Doll
+        add(4, f, first, f"seasonal ({seeds[fl[f]['seed']]['seasons'][0]})")
+    # 5: Bloom Doll
     for f, q in prio.get("bloom_doll", {}).items():
-        add(4, f, q, "Bloom Doll")
-    # 5: the rest of every seasonal one (on top of tier 3's)
+        add(5, f, q, "Bloom Doll")
+    # 6: the rest of every seasonal one (on top of tier 4's)
     for f in seasonal:
-        add(5, f, prio.get("seasonal_each", 2) - first, f"seasonal ({seeds[fl[f]['seed']]['seasons'][0]}), 2nd")
-    # 6: chores
+        add(6, f, prio.get("seasonal_each", 2) - first, f"seasonal ({seeds[fl[f]['seed']]['seasons'][0]}), 2nd")
+    # 7: chores
     act = farm.get("activity", {})
     for c in farm.get("chores", []):
         m = re.match(r"Grow (.+?) (\d+) times?", c.get("name") or "")
@@ -449,15 +452,15 @@ def needs(farm, flowers, board, now_ms, ticket="Duende Cap", prio=None):
             done = int(act.get(f"{f} Harvested", 0) - (c.get("initial") or 0))
             left = max(0, n - done - growing.get(f, 0))
             out.append({"flower": f, "count": left, "owed": n, "held": done, "growing": growing.get(f, 0), "by": by,
-                        "kind": "grow", "tier": 6, "note": f"{c['npc'].title()} chore: grow {f} {n}x",
+                        "kind": "grow", "tier": CHORE_TIER, "note": f"{c['npc'].title()} chore: grow {f} {n}x",
                         "reward": c.get("reward"),
                         "tickets": ((c.get("reward") or {}).get("items") or {}).get(ticket, 0)})
-    # 7: Floral Bed (flowers only)
+    # 8: Floral Bed (flowers only)
     for f, q in prio.get("floral_bed", {}).items():
-        add(7, f, q, "Floral Bed")
-    # 8: two of every flower
+        add(8, f, q, "Floral Bed")
+    # 9: two of every flower
     for f in sorted(fl):
-        add(8, f, prio.get("every_each", 2), "2 of every flower")
+        add(9, f, prio.get("every_each", 2), "2 of every flower")
     return out
 
 

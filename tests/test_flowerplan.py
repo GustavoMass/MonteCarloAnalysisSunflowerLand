@@ -106,8 +106,9 @@ class GrowTimeRules(unittest.TestCase):
 
 
 class FlowerPlanInvariants(unittest.TestCase):
-    PRIO = {"parents_over_days": 5, "guria": ["Purple Daffodil", "Blue Balloon Flower", "Red Balloon Flower"],
-            "guria_each": 2, "seasonal_each": 2, "every_each": 2,
+    PRIO = {"parents_over_days": 5, "delivery_stock": ["Blue Cosmos", "Purple Cosmos", "Purple Daffodil", "Red Balloon Flower",
+                                                       "Blue Balloon Flower"],
+            "delivery_each": 2, "seasonal_each": 2, "every_each": 2,
             "bloom_doll": {"Prism Petal": 3, "Celestial Frostbloom": 2, "Primula Enigma": 3},
             "floral_bed": {"Prism Petal": 1, "Celestial Frostbloom": 1, "Primula Enigma": 1,
                            "Red Pansy": 1, "Blue Pansy": 1, "Yellow Pansy": 1}}
@@ -116,6 +117,23 @@ class FlowerPlanInvariants(unittest.TestCase):
         owed = FP.needs(farm, flowers, board, now, prio=self.PRIO)
         return FP.plan_week(farm, flowers, now, {}, must_have=owed, tz_offset_h=tz, awake=awake,
                             extend_days=8 * 7, keep_full=True)
+
+    @unittest.skipUnless(os.path.exists(os.path.join(DATA, "flowers.json")), "needs Data/flowers.json")
+    def test_delivery_stock_refills_after_orders_and_beats_parents(self):
+        """An open order takes held flowers first; the delivery stock then asks for its full count
+        again, at tier 2, above the parents for long flowers."""
+        flowers = _load("flowers.json")
+        start = 1_794_000_000_000
+        farm = {"inventory": {"Blue Cosmos": 1}, "flower_beds": [{"name": None}] * 4,
+                "season": "winter", "season_started": start - DAY,
+                "orders": [{"from": "raven", "items": {"Blue Cosmos": 1}}], "chores": [], "activity": {}}
+        owed = FP.needs(farm, flowers, {}, start, prio=self.PRIO)
+        order = [m for m in owed if m["tier"] == 1 and m["flower"] == "Blue Cosmos"]
+        stock = {m["flower"]: m for m in owed if m["tier"] == 2}
+        self.assertEqual(order[0]["count"], 0)                  # the held one goes to Raven
+        self.assertEqual(stock["Blue Cosmos"]["count"], 2)      # and two more are wanted in hand
+        self.assertEqual(set(stock), set(self.PRIO["delivery_stock"]))
+        self.assertTrue(all(m["tier"] >= 3 for m in owed if m["note"].startswith("parent for")))
 
     @unittest.skipUnless(os.path.exists(os.path.join(DATA, "flowers.json")), "needs Data/flowers.json")
     def test_synthetic_four_beds(self):
