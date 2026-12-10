@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "season": "winter",
  "board": [
   {
@@ -162,7 +162,7 @@
    "label": "Giant Apple",
    "category": "Other",
    "tickets": 14,
-   "done": false
+   "done": true
   }
  ]
 }
