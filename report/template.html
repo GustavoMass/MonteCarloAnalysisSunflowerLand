@@ -121,6 +121,14 @@ h2 { scroll-margin-top: 56px; }
   <div id="wbBody"></div>
 </section>
 
+<section aria-labelledby="pr-h">
+  <h2 id="pr-h">Chapter goals: Duende Caps and track points</h2>
+  <p id="prIntro"></p>
+  <div class="tbl"><table id="prTable"></table></div>
+  <div class="chart"><h3>Share of each goal, so far and projected</h3><div class="box" style="height:260px"><canvas id="prChart"></canvas></div>
+    <p class="cap" id="prCap"></p></div>
+</section>
+
 <section aria-labelledby="n-h">
   <h2 id="n-h">Best next step: where the next FLOWER goes first</h2>
   <p class="muted" id="nIntro"></p>
@@ -316,6 +324,39 @@ function farmwideView() {
     Crop items get ${nf(100 * (W.crop_speed_credit ?? 1))}% of their faster growth: you replant on time (<code>farmwide.crop_speed_credit</code>). Prices: official market floor (or your own in <code>farmwide.item_prices</code>).`;
 }
 
+// ---------- chapter goals
+function progressView() {
+  const P = DATA.progress; if (!P) return;
+  const C = P.caps, T = P.points, off = (DATA.flower_plan || {}).tz_offset_h || -3;
+  const day = ms => new Date(ms + off * 3600e3).toLocaleString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" });
+  const when = ms => ms ? `on ${day(ms)}` : "not by the end of the chapter";
+  const at = ms => new Date(ms + off * 3600e3).toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+  const ok = (x, g) => x >= g ? "pos" : "neg";
+  $("prIntro").innerHTML = `Counted from your farm's own counters. The daily rate is the last ${nf(P.window_days, 0)} days and never includes the track bonus caps (the game keeps those out of "Duende Cap Collected"). ` +
+    `${nf(P.days_left, 1)} days left until the chapter ends (${at(P.end)}). The auction week (${at(P.auction)} to ${at(P.auction + 7 * 864e5)}, your time) has no board caps and no weekly bonus; only deliveries go on, about ${nf(C.delivery_rate, 0)} caps a day (${nf(C.deliveries_day, 1)} deliveries × ${nf(C.per_delivery, 1)} caps, an estimate).`;
+  $("prTable").innerHTML = `<thead><tr><th>Goal</th><th>Now</th><th>Per day (last ${nf(P.window_days, 0)} d)</th><th>Per day (whole chapter)</th><th>Needed per normal day</th><th>Projected at the end</th><th>Goal reached</th></tr></thead><tbody>` +
+    `<tr><td>${nf(C.goal)} Duende Caps</td><td class="num">${nf(C.total)} <span class="muted">(${nf(C.collected)} earned + ${nf(C.track_bonus)} track bonus)</span></td><td class="num">${nf(C.rate, 1)}</td><td class="num">${nf(C.avg, 1)}</td><td class="num">${nf(C.need_rate, 1)}</td>` +
+    `<td class="num ${ok(C.projected, C.goal)}">${nf(C.projected)} <span class="muted">(${nf(C.track_bonus_end)} from the track)</span></td><td class="${C.hit ? "pos" : "neg"}">${when(C.hit)}</td></tr>` +
+    `<tr><td>${nf(T.goal)} track points</td><td class="num">${nf(T.now)}</td><td class="num">${nf(T.rate, 0)}</td><td class="num">${nf(T.avg, 0)}</td><td class="num">${nf(T.need_rate, 0)}</td>` +
+    `<td class="num ${ok(T.projected, T.goal)}">${nf(T.projected)}</td><td class="${T.hit ? "pos" : "neg"}">${when(T.hit)}</td></tr></tbody>`;
+  const short = T.goal - T.projected, extra = C.projected - C.goal;
+  $("prCap").innerHTML = (short > 0 ? `Points: ${nf(short)} short at this pace; ${nf(T.need_rate - T.rate, 0)} more a day (about ${nf((T.need_rate - T.rate) / 5, 0)} caps from deliveries or bounties) closes it. ` : `Points: on pace, ${nf(-short)} to spare. `) +
+    (extra >= 0 ? `Caps: ${nf(extra)} over the goal at this pace.` : `Caps: ${nf(-extra)} short at this pace.`) +
+    ` Solid lines: what you had each day; dashed: the projection (the dip in slope is the auction week). Next milestone: ${T.next ? nf(T.next.points) + " points" : "none"}.`;
+  const H = P.history, S = P.series, labels = H.map(h => day(h.t)).concat(S.map(s => day(s.t)));
+  const pad = n => Array(n).fill(null), pc = (x, g) => Math.round(1000 * x / g) / 10;
+  const hc = H.map(h => pc(h.caps, C.goal)), hp = H.map(h => pc(h.points, T.goal));
+  const sc = [hc[hc.length - 1]].concat(S.map(s => pc(s.caps, C.goal))), sp = [hp[hp.length - 1]].concat(S.map(s => pc(s.points, T.goal)));
+  const line = (label, data, color, dash) => ({ type: "line", label, data, borderColor: color, backgroundColor: color, borderDash: dash ? [5, 4] : [], pointRadius: 0, borderWidth: 2, spanGaps: false });
+  mk("prChart", { data: { labels, datasets: [
+      line("Duende Caps", hc.concat(pad(S.length)), css("--cow")),
+      line("Caps, projected", pad(H.length - 1).concat(sc), css("--cow"), true),
+      line("Track points", hp.concat(pad(S.length)), css("--pig")),
+      line("Points, projected", pad(H.length - 1).concat(sp), css("--pig"), true),
+      line("Goal", labels.map(() => 100), css("--muted"), true) ] },
+    options: { maintainAspectRatio: false, plugins: { legend: { labels: { color: css("--muted") } }, tooltip: { callbacks: { label: c => `${c.dataset.label}: ${nf(c.raw, 1)}%` } } },
+      scales: axes("", "% of goal", { x: { ticks: { color: css("--muted"), maxTicksLimit: 12 } } }) } });
+}
 // ---------- tickets
 // ---------- upgrades
 function upgradeView() {
@@ -639,7 +680,7 @@ function nextView() {
     `At that pace mining alone pays for both buildings in about ${nf(tot / Math.max(M.both_net, 0.1), 1)} weeks.`;
 }
 
-function all() { document.querySelectorAll(".coinNote").forEach(e => e.textContent = COIN_TXT); nextView(); levelCharts(); boostView(); farmwideView(); growthView(); upgradeView(); flowerPlanView(); boardView(); nftView(); toolsView(); greenhouseView(); }
+function all() { document.querySelectorAll(".coinNote").forEach(e => e.textContent = COIN_TXT); nextView(); levelCharts(); boostView(); farmwideView(); growthView(); upgradeView(); flowerPlanView(); boardView(); progressView(); nftView(); toolsView(); greenhouseView(); }
 function init() {
   $("fid").textContent = DATA.meta.farm.farm_id; $("gen").textContent = DATA.meta.generated; $("tax").textContent = (C.sell_fee * 100) + "%";
   method(); all();
