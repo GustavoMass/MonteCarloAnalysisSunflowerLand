@@ -1,0 +1,49 @@
+# Handoff: context that lived only in chat
+
+Written 11 Dec 2026, before the old chat history was deleted. Read this with `CLAUDE.md` at the start of a new session.
+
+## Daily run (when the user says good morning / "roda aí" / "sup")
+1. `git switch main && git pull --ff-only`
+2. `python run.py --prices --no-open` (2 official API calls: farm + market report). Add `--nft` only when the user asks about NFT values; `--info` only for the flower book / delivery catalog. To rebuild without calling the API (same day), use `--offline`.
+3. Branch `data/YYYY-MM-DD-snapshot`, commit `Data: D Mon snapshot`, PR, `gh pr merge --merge --delete-branch`. The user allows commit, PR and merge in this personal repo. There is no `develop` branch: branches come from `main`.
+4. Republish the report page (`report/index.html`) as the "Barnyard Monte Carlo" artifact, shared publicly.
+5. Reply in Portuguese, short (caveman style). Daily summary: open weekly board items (crafting grid + FLOWER cost, crustaceans, flowers, exotic), the flower plan (seed + cross item + alternatives, times in Brasília), flower orders. Never show seed stock or seed cost. Skip the faction pet unless asked or near a feed week.
+
+## Report page
+- Old link (work account): https://claude.ai/artifact/CwuNpNH49q4gMtdesbSmMv. It belongs to the old account, so the new account probably cannot update it. Publish a new artifact from `report/index.html` and give the user the new link.
+
+## Only on this computer (not in git)
+- `.env` with `SFL_API_KEY` (gitignored). Never print, commit or paste it.
+- A clone of the game code (sunflower-land repo) was in a temp scratchpad. Clone it again when game rules need checking: https://github.com/sunflower-land/sunflower-land (rules are in `src/features/game`).
+- Claude memory notes in `~/.claude/projects/...MonteCarloAnalysisSunflowerLand/memory/`. Their content is copied below.
+
+## User rules (from memory notes)
+- Data: daily = farm + prices (2 official requests). Never refresh-everything runs; the user was rate-limited once by sfl-manager and was upset.
+- Sources: game code first; sfl.world for crafting grids and flower recipes (WebFetch gets 403 there: open it in the browser). Epic flowers have fixed recipes. Never use other third-party sites or guess mechanics from UI text.
+- Weekly reset: board, season week and chores turn Monday 00:00 UTC = Sunday 21:00 Brasília. Board items not delivered by then are lost; warn when a harvest lands after it.
+- Faction pet: not in the daily reply.
+- Never give investment advice; give game costs only.
+
+## Game facts the user stated (server-side, not in the code)
+- Their helmet doubles base marine-map odds; the full moon adds +100% more. White Shark map piece: 90% at full moon; Horse Mackerel: capped at 100%.
+- 45 fishing casts a day.
+- A future wearable, the Luminous Anglerfish topper, gives x1.5 fish XP.
+- Miranda's Fruit Picker Apron (+0.1 on 4 fruits) is owned. Old Salty's Pirate Potion (500 friendship) is next.
+
+## Plans in progress
+- **Marine maps:**
+  - Gilded Swordfish at 4/9. Plan: wait for the full moon (about 23 Dec, summer week) and use 6–7 Crab Sticks on White Shark (97% for 5 pieces in 7 tries).
+  - The user has 2 Crab Sticks. Craft 2 spring sticks in the 14–20 Dec week from Blue Crab, Hermit Crab and Sea Slug.
+  - Starlight Tuna at 4/9. Plan: 5 summer Fish Flakes on Horse Mackerel at the full moon.
+  - Phantom Barracuda and Radiant Ray at 0/9: not realistic soon.
+- **Faction pet:** fed for 7–13 Dec, so the x1.5 food XP week is 14–20 Dec (streak 8).
+- **Chapter goals** (Cave Dwellers, ends 1 Feb 2027):
+  - 9,000 Duende Caps: on pace for ~10,770, reached about 18 Jan.
+  - 60,000 track points: ~460 short at this pace. 3 Obsidian bounties (~190 points each) close the gap.
+  - Auction week 4 Jan 2027: no board caps and no weekly bonus; deliveries go on.
+  - The report section "Chapter goals" tracks this.
+- **Flower plan:** tier 2 is a delivery stock (2 each of Blue Cosmos, Purple Cosmos, Purple Daffodil, Red Balloon, Blue Balloon) so Raven, Guria and goblin orders go out the day they open. If Raven asks for a hard seasonal flower, the user accepts losing that delivery day.
+- **User choices:**
+  - Skips the Sizzle Doll on the board (too much FLOWER).
+  - Fine with the current Finley orders.
+- **Mutant:** Beetle Sheep won 8 Dec. Tradeable from 1 Feb 2027, withdrawable from 1 Mar 2027; sheep produce x0.925 time. The model counts it once placed.
