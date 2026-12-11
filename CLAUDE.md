@@ -1,5 +1,7 @@
 # Sunflower Land Monte Carlo: working rules
 
+Start of a session: also read `docs/HANDOFF.md` (daily run flow, report publishing, plans in progress, user preferences).
+
 ## Data sources (what the game allows)
 - **Primary: the official Community API** (`api.sunflower-land.com`, key `SFL_API_KEY` in `.env`, header `x-api-key`; VIP + level 50+). About one request per 5 s.
   - Farm (`/community/farms/{id}`): beds, inventory, orders, weekly board (`bounties.requests` / `completed`), season. Live.
