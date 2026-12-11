@@ -30,6 +30,7 @@ from sflmc import game as G
 from sflmc import greenhouse as GREENHOUSE
 from sflmc import herd as H
 from sflmc import nfts as NFT
+from sflmc import progress as PROGRESS
 from sflmc import tools as TOOLS
 from sflmc import sim as S
 
@@ -140,6 +141,10 @@ def model_signature(farm, animal, eco):
 
 
 # ---------------------------------------------------------------- tickets
+
+PROGRESS_KEYS = {"caps": "Duende Cap Collected", "points": "Cave Dwellers Points Earned",
+                 "free": "Cave Dwellers free Milestone Claimed", "premium": "Cave Dwellers premium Milestone Claimed",
+                 "deliveries": "Ticket Order Delivered"}
 
 def ticket_plan(cfg, farm_d, board_week, herd_tickets):
     bonus = cfg["vip_bonus"] * bool(farm_d.get("vip", True)) + len(farm_d.get("chapter_wearables", []))
@@ -357,6 +362,15 @@ def main():
                  and x["policy"] == pname and x["buffer"] == buf)
         herd_tickets[animal] = {"tickets": h["tickets"]["p50"], "policy": pname, "buffer": buf}
     out["tickets"] = ticket_plan(cfg, farm_d, board_week, herd_tickets)
+    track = load(os.path.join(DATA, "chapter_track.json"), {})
+    if track:
+        hist_path = os.path.join(DATA, "progress_history.json")
+        hist = PROGRESS.add_row(load(hist_path, {"rows": []}), farm_d, PROGRESS_KEYS)
+        with open(hist_path, "w", encoding="utf-8") as f:
+            json.dump(hist, f, indent=1)
+        out["progress"] = PROGRESS.evaluate(hist, track, {"caps": cfg["ticket_goal"], "points": cfg["points_goal"]},
+                                            out["tickets"]["npcs"], cfg.get("timezone_offset_hours", 0),
+                                            vip=bool(farm_d.get("vip", True)))
     out["flowers"] = flower_guide(farm_d, load(os.path.join(DATA, "flowers.json"), {}),
                                   load(os.path.join(DATA, "ticket_orders_history.json"), {}), board_week,
                                   cfg["chapter_weeks"])

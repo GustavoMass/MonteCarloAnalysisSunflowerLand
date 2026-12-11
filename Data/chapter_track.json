@@ -1,0 +1,319 @@
+{
+ "_source": "sunflower-land src/features/game/types/tracks.ts CAVE_DWELLERS_CHAPTER_TRACKS (milestone points and Duende Cap rewards); chapters.ts Cave Dwellers dates; claimBountyBonus.ts NO_BONUS_BOUNTIES_WEEK (auction week).",
+ "chapter": "Cave Dwellers",
+ "ticket": "Duende Cap",
+ "start": "2026-11-02T00:00:00Z",
+ "tasks_begin": "2026-11-09T00:00:00Z",
+ "end": "2027-02-01T00:00:00Z",
+ "auction_week": "2027-01-04",
+ "bounty_bonus": 100,
+ "task_points": {
+  "delivery": 5,
+  "bounty": 5,
+  "chore": 3,
+  "coin_delivery": 10,
+  "flower_delivery": 10
+ },
+ "milestones": [
+  {
+   "points": 10,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 20,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 72,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 157,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 263,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 383,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 516,
+   "free_caps": 10,
+   "premium_caps": 10
+  },
+  {
+   "points": 660,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 814,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 978,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 1149,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 1329,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 1515,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 1709,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 1910,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 2116,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 2329,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 2547,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 2771,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 3000,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 3182,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 3553,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 4057,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 4675,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 5394,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 6205,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 7101,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 8078,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 9131,
+   "free_caps": 10,
+   "premium_caps": 10
+  },
+  {
+   "points": 10257,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 11453,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 12715,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 14043,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 15433,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 16884,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 18395,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 19963,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 21587,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 23267,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 25000,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 25137,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 25494,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 26047,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 26782,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 27693,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 28773,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 30019,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 31425,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 32989,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 34709,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 36581,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 38603,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 40775,
+   "free_caps": 10,
+   "premium_caps": 10
+  },
+  {
+   "points": 43093,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 45556,
+   "free_caps": 0,
+   "premium_caps": 0
+  },
+  {
+   "points": 48162,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 50912,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 53802,
+   "free_caps": 0,
+   "premium_caps": 10
+  },
+  {
+   "points": 56831,
+   "free_caps": 10,
+   "premium_caps": 0
+  },
+  {
+   "points": 60000,
+   "free_caps": 0,
+   "premium_caps": 0
+  }
+ ]
+}

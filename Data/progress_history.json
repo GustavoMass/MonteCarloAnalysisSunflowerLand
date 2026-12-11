@@ -1,0 +1,189 @@
+{
+ "_note": "One row per day from the farm snapshot (farm activity counters; 'at' is the fetch time, local). run.py adds a row every run.",
+ "rows": [
+  {
+   "at": "2026-11-06 15:34",
+   "caps": 5,
+   "points": 0,
+   "free": 0,
+   "premium": 0,
+   "deliveries": 276
+  },
+  {
+   "at": "2026-11-09 10:36",
+   "caps": 269,
+   "points": 1333,
+   "free": 12,
+   "premium": 12,
+   "deliveries": 286
+  },
+  {
+   "at": "2026-11-10 08:14",
+   "caps": 435,
+   "points": 2256,
+   "free": 16,
+   "premium": 16,
+   "deliveries": 296
+  },
+  {
+   "at": "2026-11-11 09:42",
+   "caps": 573,
+   "points": 3077,
+   "free": 19,
+   "premium": 19,
+   "deliveries": 301
+  },
+  {
+   "at": "2026-11-12 08:38",
+   "caps": 656,
+   "points": 3577,
+   "free": 21,
+   "premium": 21,
+   "deliveries": 306
+  },
+  {
+   "at": "2026-11-16 15:06",
+   "caps": 1085,
+   "points": 6070,
+   "free": 25,
+   "premium": 25,
+   "deliveries": 332
+  },
+  {
+   "at": "2026-11-18 08:18",
+   "caps": 1299,
+   "points": 7226,
+   "free": 27,
+   "premium": 27,
+   "deliveries": 342
+  },
+  {
+   "at": "2026-11-19 08:08",
+   "caps": 1547,
+   "points": 8617,
+   "free": 28,
+   "premium": 28,
+   "deliveries": 354
+  },
+  {
+   "at": "2026-11-23 16:51",
+   "caps": 2012,
+   "points": 11268,
+   "free": 30,
+   "premium": 30,
+   "deliveries": 382
+  },
+  {
+   "at": "2026-11-24 08:20",
+   "caps": 2045,
+   "points": 11486,
+   "free": 30,
+   "premium": 30,
+   "deliveries": 385
+  },
+  {
+   "at": "2026-11-25 08:15",
+   "caps": 2323,
+   "points": 13035,
+   "free": 32,
+   "premium": 32,
+   "deliveries": 398
+  },
+  {
+   "at": "2026-11-26 08:06",
+   "caps": 2403,
+   "points": 13520,
+   "free": 32,
+   "premium": 32,
+   "deliveries": 403
+  },
+  {
+   "at": "2026-11-27 07:29",
+   "caps": 2469,
+   "points": 13935,
+   "free": 32,
+   "premium": 32,
+   "deliveries": 411
+  },
+  {
+   "at": "2026-11-30 08:02",
+   "caps": 2914,
+   "points": 16453,
+   "free": 34,
+   "premium": 34,
+   "deliveries": 432
+  },
+  {
+   "at": "2026-12-01 08:26",
+   "caps": 3035,
+   "points": 17119,
+   "free": 35,
+   "premium": 35,
+   "deliveries": 440
+  },
+  {
+   "at": "2026-12-02 08:15",
+   "caps": 3180,
+   "points": 17943,
+   "free": 35,
+   "premium": 35,
+   "deliveries": 448
+  },
+  {
+   "at": "2026-12-03 08:41",
+   "caps": 3285,
+   "points": 18531,
+   "free": 36,
+   "premium": 36,
+   "deliveries": 458
+  },
+  {
+   "at": "2026-12-04 09:39",
+   "caps": 3370,
+   "points": 19015,
+   "free": 36,
+   "premium": 36,
+   "deliveries": 464
+  },
+  {
+   "at": "2026-12-07 08:04",
+   "caps": 3681,
+   "points": 20805,
+   "free": 37,
+   "premium": 37,
+   "deliveries": 481
+  },
+  {
+   "at": "2026-12-08 08:22",
+   "caps": 3951,
+   "points": 22266,
+   "free": 38,
+   "premium": 38,
+   "deliveries": 490
+  },
+  {
+   "at": "2026-12-09 09:53",
+   "caps": 4055,
+   "points": 22855,
+   "free": 38,
+   "premium": 38,
+   "deliveries": 498
+  },
+  {
+   "at": "2026-12-10 13:16",
+   "caps": 4166,
+   "points": 23489,
+   "free": 39,
+   "premium": 39,
+   "deliveries": 507
+  },
+  {
+   "at": "2026-12-11 09:33",
+   "caps": 4285,
+   "points": 24173,
+   "free": 39,
+   "premium": 39,
+   "deliveries": 516
+  }
+ ]
+}
