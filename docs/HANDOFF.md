@@ -6,11 +6,17 @@ Written 11 Dec 2026, before the old chat history was deleted. Read this with `CL
 1. `git switch main && git pull --ff-only`
 2. `python run.py --prices --no-open` (2 official API calls: farm + market report). Add `--nft` only when the user asks about NFT values; `--info` only for the flower book / delivery catalog. To rebuild without calling the API (same day), use `--offline`.
 3. Branch `data/YYYY-MM-DD-snapshot`, commit `Data: D Mon snapshot`, PR, `gh pr merge --merge --delete-branch`. The user allows commit, PR and merge in this personal repo. There is no `develop` branch: branches come from `main`.
-4. Republish the report page (`report/index.html`) as the "Barnyard Monte Carlo" artifact, shared publicly.
+4. Republish the report page (`report/index.html`) to the one "Barnyard Monte Carlo" artifact (see Report page). Phone and PC sessions update the same artifact. Keep it private: the user does not want it public.
 5. Reply in Portuguese, short (caveman style). Daily summary: open weekly board items (crafting grid + FLOWER cost, crustaceans, flowers, exotic), the flower plan (seed + cross item + alternatives, times in Brasília), flower orders. Never show seed stock or seed cost. Skip the faction pet unless asked or near a feed week.
 
 ## Report page
-- Old link (work account): https://claude.ai/artifact/CwuNpNH49q4gMtdesbSmMv. It belongs to the old account, so the new account probably cannot update it. Publish a new artifact from `report/index.html` and give the user the new link.
+- Live artifact (current account): https://claude.ai/artifact/GhHVFyzGyJR2gWhVMmonYf, slug `7f18fdc6-3257-41e6-8dc2-c7a7877592f0`. Every session (phone or PC) republishes this slug: `get_artifact` for the live version, then `publish_files` with `slug` + `base_version`, `index.html` from `report/index.html`. Never create a new one, never share it publicly.
+- The old link from the work account (CwuNpNH49q4gMtdesbSmMv) is dead: do not use it.
+
+## Cloud sessions (phone)
+- Use the cloud environment "MonteCarloAnalysisSunflowerLand": its network allows `api.sunflower-land.com`.
+- The container has no `.env`. Copy it from the user's Google Drive (ask the user where) into the repo root, never print it. Or the user saves the key as a Network secret on that environment.
+- `git push` needs the Claude GitHub App on this repo.
 
 ## Only on this computer (not in git)
 - `.env` with `SFL_API_KEY` (gitignored). Never print, commit or paste it.
