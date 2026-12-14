@@ -13,8 +13,7 @@
   "_growth": "Land expansions to the next island vs. levels bought with XP food. xp_foods: cooked nonstop (VIP queue of 3); dishes that share a building split its time evenly. faction_pet_xp: Faction Pet XP multiplier you eat under (1.5 = you only eat in weeks after an 8+ week fed streak; 1 = eat any time).",
   "growth": {"xp_foods": ["Pizza Margherita", "Spaghetti al Limone", "Lemon Cheesecake", "Truffle Cake", "Creamy Truffle Risotto"], "faction_pet_xp": 1.5,
              "_skill_plan": "Your skill order for the levels the feast buys (rank 2 = rank-up: points + Ascension Shards). The rest follows best FLOWER per point.",
-             "skill_plan": [{"skill": "Tough Tree", "rank": 2},
-                            {"skill": "Fine Fibers"}, {"skill": "Chonky Feed", "rank": 2}],
+             "skill_plan": [{"skill": "Fine Fibers"}],
              "_skip_skills": "Never bought: trees stay on 2 h, stones on 4 h, and no ore refill skills at all.",
              "skip_skills": ["Tree Charge", "Speed Miner", "Iron Hustle", "Midas Sprint", "Midas Rush", "Fireside Alchemist"]},
   "_tools": "Your day: checks every `every` hours from `start` to `end` (local). Trees: tree_checks chops a day per tree x tree_mult (Tree Turnaround); stones: stone_checks a day.",
@@ -34,7 +33,7 @@
 
   "_builds": "Skill builds to compare, applied to your live skills: remove these skills, then add {skill: rank}. The first one is your plan.",
   "builds": {
-    "Your skills": {"remove": ["Clucky Grazing"], "add": {"Chonky Feed": 1}}
+    "Your skills": {"remove": [], "add": {}}
   },
 
   "chapter_weeks": 12,
