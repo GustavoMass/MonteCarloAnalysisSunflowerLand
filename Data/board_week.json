@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "season": "spring",
  "board": [
   {
@@ -72,7 +72,7 @@
    "label": "Sea Urchin",
    "category": "Other",
    "tickets": 8,
-   "done": false
+   "done": true
   },
   {
    "label": "Sea Slug",
@@ -150,13 +150,13 @@
    "label": "Giant Orange",
    "category": "Other",
    "tickets": 7,
-   "done": false
+   "done": true
   },
   {
    "label": "Giant Banana",
    "category": "Other",
    "tickets": 30,
-   "done": false
+   "done": true
   },
   {
    "label": "Giant Apple",
