@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "season": "spring",
  "board": [
   {
@@ -144,7 +144,7 @@
    "label": "Buzz Doll",
    "category": "Other",
    "tickets": 25,
-   "done": false
+   "done": true
   },
   {
    "label": "Giant Orange",
