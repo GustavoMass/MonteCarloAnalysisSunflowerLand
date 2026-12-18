@@ -50,6 +50,6 @@ Written 11 Dec 2026, before the old chat history was deleted. Read this with `CL
   - The report section "Chapter goals" tracks this.
 - **Flower plan:** tier 2 is a delivery stock (2 each of Blue Cosmos, Purple Cosmos, Purple Daffodil, Red Balloon, Blue Balloon) so Raven, Guria and goblin orders go out the day they open. If Raven asks for a hard seasonal flower, the user accepts losing that delivery day.
 - **User choices:**
-  - Skips the Sizzle Doll on the board (too much FLOWER).
+  - Board dolls: decides by FLOWER cost. Week 14–20 Dec: made the Sizzle Doll, skipped the Ember Doll (~16.5 FLOWER, too expensive).
   - Fine with the current Finley orders.
 - **Mutant:** Beetle Sheep won 8 Dec. Tradeable from 1 Feb 2027, withdrawable from 1 Mar 2027; sheep produce x0.925 time. The model counts it once placed.
