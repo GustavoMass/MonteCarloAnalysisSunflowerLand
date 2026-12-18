@@ -307,11 +307,12 @@ def _age_h(path):
     return (time.time() - os.path.getmtime(path)) / 3600 if os.path.exists(path) else 1e9
 
 
-def refresh(data_dir, farm_id, nft_names=(), max_age=None, extras=()):
+def refresh(data_dir, farm_id, nft_names=(), max_age=None, extras=(), farm_only=False):
     """Daily refresh. With SFL_API_KEY: farm + today's market prices from the official API (2 calls).
     Without: farm + weekly board from sfl-manager (3 calls). extras adds "prices" (1 call),
     "info" (flower book + delivery catalog, 2 calls) or "nft" (official key: NFT floors from the same
-    market report, no extra call; without a key: one sfl-manager call per NFT season, ~15)."""
+    market report, no extra call; without a key: one sfl-manager call per NFT season, ~15).
+    farm_only (official key): skip the market report, so a later check the same day is 1 call."""
     age = {**MAX_AGE, **(max_age or {})}
     extras = set(extras)
     del CALLS[:]
@@ -328,7 +329,7 @@ def refresh(data_dir, farm_id, nft_names=(), max_age=None, extras=()):
     farm = parse_farm(raw, farm_id)
     board = parse_board(raw)
     files = []
-    if key:                                          # daily: today's market report, 1 more request
+    if key and not farm_only:                        # daily: today's market report, 1 more request
         try:
             time.sleep(5)                            # Community API: about one request per 5 s
             items, day, usd = _official_market(key)
