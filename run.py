@@ -4,6 +4,7 @@
     python run.py --prices     # ...also market prices (1 call)
     python run.py --info       # ...also the flower book and delivery catalog (2 calls)
     python run.py --nft        # ...also NFT floor prices (official key: same market call, no extra request)
+    python run.py --farm-only --force  # later the same day: farm again, keep prices (1 call)
     python run.py --offline    # reuse the files in Data/
     python run.py --no-open    # don't open the browser
     python run.py --quick      # 10x fewer runs, for trying config changes
@@ -203,6 +204,7 @@ def main():
     ap.add_argument("--quick", action="store_true", help="10x fewer runs")
     ap.add_argument("--force", action="store_true", help="fetch the farm again even if fetched minutes ago")
     ap.add_argument("--prices", action="store_true", help="also fetch market prices")
+    ap.add_argument("--farm-only", action="store_true", help="official key: farm only (1 request), keep today's prices")
     ap.add_argument("--info", action="store_true", help="also fetch the flower book and delivery catalog")
     ap.add_argument("--nft", action="store_true", help="also refresh NFT floor prices (official key: from the same market report)")
     ap.add_argument("--config", default=os.path.join(HERE, "config.json"))
@@ -219,7 +221,7 @@ def main():
             extras = [x for x in fetch.EXTRAS if getattr(args, x)]
             print("Fetching farm and weekly board" + "".join(f", {x}" for x in extras) + " ...")
             fetch.refresh(DATA, fid, nft_names, {"land": 0} if args.force else cfg.get("refresh_max_age_hours"),
-                          extras=extras)
+                          extras=extras, farm_only=args.farm_only)
         except Exception as e:  # network down, API changed: keep going on cached data
             print(f"  refresh failed ({e}); using cached files in Data/", file=sys.stderr)
     farm_d = load(os.path.join(DATA, f"farm_{fid}.json"))
