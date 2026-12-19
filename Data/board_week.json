@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "season": "spring",
  "board": [
   {
    "label": "Yellow Lotus",
    "category": "Flowers",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "Blue Lavender",
@@ -24,13 +24,13 @@
    "label": "Red Cosmos",
    "category": "Flowers",
    "tickets": 8,
-   "done": false
+   "done": true
   },
   {
    "label": "White Balloon Flower",
    "category": "Flowers",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "Ray",
@@ -120,7 +120,7 @@
    "label": "Sizzle Doll",
    "category": "Other",
    "tickets": 20,
-   "done": false
+   "done": true
   },
   {
    "label": "Ember Doll",
