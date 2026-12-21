@@ -37,11 +37,11 @@ Written 11 Dec 2026, before the old chat history was deleted. Read this with `CL
 - Miranda's Fruit Picker Apron (+0.1 on 4 fruits) is owned. Old Salty's Pirate Potion (500 friendship) is next.
 
 ## Plans in progress
-- **Marine maps:**
-  - Gilded Swordfish at 4/9. Plan: wait for the full moon (about 23 Dec, summer week) and use 6–7 Crab Sticks on White Shark (97% for 5 pieces in 7 tries).
-  - The user has 2 Crab Sticks. Craft 2 spring sticks in the 14–20 Dec week from Blue Crab, Hermit Crab and Sea Slug.
-  - Starlight Tuna at 4/9. Plan: 5 summer Fish Flakes on Horse Mackerel at the full moon.
-  - Phantom Barracuda and Radiant Ray at 0/9: not realistic soon.
+- **Marine maps** (21 Dec, from farm activity "X Map Piece Found"; 9 pieces make the marvel):
+  - Starlight Tuna and Twilight Anglerfish done (9/9).
+  - Gilded Swordfish 5/9: Crab Stick (guaranteed White Shark, 90% at full moon) — 5 sticks ≈ 92%, 6 ≈ 98% for the 4 missing. User has 6.
+  - Phantom Barracuda 4/9: Fish Flake on Squid, ~15% a cast at full moon (5% base × helmet × moon). Summer flake = 4 Anchovy + 2 Butterflyfish + 2 Sea Horse (1 h). Finishing needs ~31 flakes for 50%: progress only, one moon at a time.
+  - Radiant Ray 0/9, Betta 1/9, Macropinna/Manatee 0/9: not realistic.
 - **Faction pet:** fed for 7–13 Dec, so the x1.5 food XP week is 14–20 Dec (streak 8).
 - **Chapter goals** (Cave Dwellers, ends 1 Feb 2027):
   - 9,000 Duende Caps: on pace for ~10,770, reached about 18 Jan.
