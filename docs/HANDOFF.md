@@ -2,7 +2,10 @@
 
 Written 11 Dec 2026, before the old chat history was deleted. Read this with `CLAUDE.md` at the start of a new session.
 
-## Daily run (when the user says good morning / "roda aí" / "sup")
+## "Quais flores?" / "which flower now?" (fast path)
+- Answer in the chat right away: `python run.py --farm-only --force --no-open` (or `--offline` if the farm was read minutes ago), read the flower plan from `results/results.json`, reply. No report republish, no commit, no PR. The user found the full flow too slow for this question.
+
+## Daily run (only when the user asks for the report: "relatório", "roda aí", "sup")
 1. `git switch main && git pull --ff-only`
 2. `python run.py --prices --no-open` (2 official API calls: farm + market report). Add `--nft` only when the user asks about NFT values; `--info` only for the flower book / delivery catalog. To rebuild without calling the API (same day), use `--offline`.
 3. Branch `data/YYYY-MM-DD-snapshot`, commit `Data: D Mon snapshot`, PR, `gh pr merge --merge --delete-branch`. The user allows commit, PR and merge in this personal repo. There is no `develop` branch: branches come from `main`.
