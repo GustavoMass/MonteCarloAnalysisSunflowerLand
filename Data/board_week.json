@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "season": "summer",
  "board": [
   {
@@ -84,19 +84,19 @@
    "label": "White Carrot",
    "category": "Other",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Warty Goblin Pumpkin",
    "category": "Other",
    "tickets": 4,
-   "done": false
+   "done": true
   },
   {
    "label": "Adirondack Potato",
    "category": "Other",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "Obsidian",
@@ -120,7 +120,7 @@
    "label": "Moo Doll",
    "category": "Other",
    "tickets": 20,
-   "done": false
+   "done": true
   },
   {
    "label": "Crude Doll",
