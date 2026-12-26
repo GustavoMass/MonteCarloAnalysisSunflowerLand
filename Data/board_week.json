@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24",
+ "fetched": "2026-12-26",
  "season": "summer",
  "board": [
   {
@@ -18,7 +18,7 @@
    "label": "Red Gladiolus",
    "category": "Flowers",
    "tickets": 6,
-   "done": false
+   "done": true
   },
   {
    "label": "White Balloon Flower",
@@ -30,7 +30,7 @@
    "label": "White Pansy",
    "category": "Flowers",
    "tickets": 3,
-   "done": false
+   "done": true
   },
   {
    "label": "Mahi Mahi",
