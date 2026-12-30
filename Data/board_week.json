@@ -18,7 +18,7 @@
    "label": "Yellow Daffodil",
    "category": "Flowers",
    "tickets": 7,
-   "done": false
+   "done": true
   },
   {
    "label": "Red Clover",
@@ -72,7 +72,7 @@
    "label": "Anemone",
    "category": "Other",
    "tickets": 12,
-   "done": false
+   "done": true
   },
   {
    "label": "Sea Urchin",
