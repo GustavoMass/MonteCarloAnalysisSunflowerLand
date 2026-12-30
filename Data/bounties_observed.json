@@ -28,7 +28,8 @@
    "6": 600,
    "8": 1070,
    "5": 480,
-   "10": 1610
+   "10": 1610,
+   "12": 2550
   },
   "Pig": {
    "6": 1340,
@@ -41,28 +42,34 @@
    "10": 3780,
    "3": 420,
    "4": 680,
-   "15": 9020
+   "15": 9020,
+   "11": 4760
   }
  },
  "gems_per_gem_bounty": 5,
  "gem_flower": 0.067,
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "current_board": {
   "Chicken": [
+   {
+    "level": 11,
+    "kind": "coins",
+    "amount": 390
+   },
+   {
+    "level": 12,
+    "kind": "coins",
+    "amount": 470
+   },
    {
     "level": 4,
     "kind": "coins",
     "amount": 110
    },
    {
-    "level": 9,
+    "level": 8,
     "kind": "coins",
-    "amount": 260
-   },
-   {
-    "level": 5,
-    "kind": "coins",
-    "amount": 120
+    "amount": 220
    },
    {
     "level": 3,
@@ -70,29 +77,24 @@
     "amount": 100
    },
    {
+    "level": 7,
+    "kind": "coins",
+    "amount": 180
+   },
+   {
+    "level": 10,
+    "kind": "coins",
+    "amount": 310
+   },
+   {
     "level": 5,
     "kind": "coins",
     "amount": 120
    },
    {
-    "level": 12,
+    "level": 7,
     "kind": "coins",
-    "amount": 470
-   },
-   {
-    "level": 12,
-    "kind": "coins",
-    "amount": 470
-   },
-   {
-    "level": 9,
-    "kind": "coins",
-    "amount": 260
-   },
-   {
-    "level": 11,
-    "kind": "coins",
-    "amount": 390
+    "amount": 180
    },
    {
     "level": 11,
@@ -105,14 +107,34 @@
     "amount": 5
    },
    {
-    "level": 3,
+    "level": 4,
     "kind": "gems",
     "amount": 5
+   },
+   {
+    "level": 3,
+    "kind": "tickets",
+    "amount": 1
    },
    {
     "level": 7,
     "kind": "tickets",
     "amount": 2
+   },
+   {
+    "level": 8,
+    "kind": "tickets",
+    "amount": 2
+   },
+   {
+    "level": 9,
+    "kind": "tickets",
+    "amount": 2
+   },
+   {
+    "level": 14,
+    "kind": "tickets",
+    "amount": 3
    },
    {
     "level": 2,
@@ -125,78 +147,58 @@
     "amount": 2
    },
    {
-    "level": 15,
+    "level": 4,
     "kind": "tickets",
-    "amount": 3
-   },
-   {
-    "level": 9,
-    "kind": "tickets",
-    "amount": 2
-   },
-   {
-    "level": 10,
-    "kind": "tickets",
-    "amount": 3
-   },
-   {
-    "level": 14,
-    "kind": "tickets",
-    "amount": 3
-   },
-   {
-    "level": 9,
-    "kind": "tickets",
-    "amount": 2
+    "amount": 1
    }
   ],
   "Cow": [
    {
-    "level": 3,
+    "level": 15,
     "kind": "coins",
-    "amount": 540
+    "amount": 9900
    },
    {
-    "level": 5,
+    "level": 11,
+    "kind": "tickets",
+    "amount": 5
+   },
+   {
+    "level": 7,
+    "kind": "tickets",
+    "amount": 4
+   },
+   {
+    "level": 2,
     "kind": "tickets",
     "amount": 3
    },
    {
-    "level": 14,
-    "kind": "tickets",
-    "amount": 5
-   },
-   {
-    "level": 15,
-    "kind": "tickets",
-    "amount": 5
-   },
-   {
-    "level": 8,
+    "level": 6,
     "kind": "tickets",
     "amount": 4
    }
   ],
   "Sheep": [
    {
-    "level": 10,
+    "level": 12,
     "kind": "coins",
-    "amount": 1610
+    "amount": 2550
    },
    {
-    "level": 8,
+    "level": 12,
+    "kind": "tickets",
+    "amount": 4
+   },
+   {
+    "level": 9,
     "kind": "tickets",
     "amount": 3
    },
    {
-    "level": 5,
+    "level": 9,
     "kind": "tickets",
-    "amount": 2
-   },
-   {
-    "level": 14,
-    "kind": "tickets",
-    "amount": 4
+    "amount": 3
    },
    {
     "level": 7,
@@ -206,39 +208,39 @@
   ],
   "Pig": [
    {
-    "level": 6,
-    "kind": "coins",
-    "amount": 1340
-   },
-   {
     "level": 12,
     "kind": "coins",
     "amount": 5740
    },
    {
-    "level": 13,
+    "level": 10,
     "kind": "coins",
-    "amount": 6730
+    "amount": 3780
    },
    {
-    "level": 9,
+    "level": 15,
     "kind": "coins",
-    "amount": 3030
+    "amount": 9020
    },
    {
-    "level": 9,
+    "level": 15,
     "kind": "coins",
-    "amount": 3030
+    "amount": 9020
    },
    {
-    "level": 3,
-    "kind": "gems",
-    "amount": 5
+    "level": 11,
+    "kind": "coins",
+    "amount": 4760
    },
    {
-    "level": 7,
+    "level": 5,
     "kind": "gems",
     "amount": 10
+   },
+   {
+    "level": 4,
+    "kind": "gems",
+    "amount": 5
    }
   ]
  }

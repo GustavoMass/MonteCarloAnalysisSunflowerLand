@@ -272,6 +272,30 @@
    "free": 49,
    "premium": 49,
    "deliveries": 617
+  },
+  {
+   "at": "2026-12-26 01:52",
+   "caps": 6325,
+   "points": 35542,
+   "free": 50,
+   "premium": 50,
+   "deliveries": 627
+  },
+  {
+   "at": "2026-12-28 02:11",
+   "caps": 6704,
+   "points": 37637,
+   "free": 51,
+   "premium": 51,
+   "deliveries": 641
+  },
+  {
+   "at": "2026-12-30 18:57",
+   "caps": 7092,
+   "points": 39729,
+   "free": 52,
+   "premium": 52,
+   "deliveries": 663
   }
  ]
 }

@@ -51,8 +51,9 @@ Written 11 Dec 2026, before the old chat history was deleted. Read this with `CL
   - 60,000 track points: ~460 short at this pace. 3 Obsidian bounties (~190 points each) close the gap.
   - Auction week 4 Jan 2027: no board caps and no weekly bonus; deliveries go on.
   - The report section "Chapter goals" tracks this.
-- **Flower plan:** tier 2 is a delivery stock (2 each of Blue Cosmos, Purple Cosmos, Purple Daffodil, Red Balloon, Blue Balloon) so Raven, Guria and goblin orders go out the day they open. If Raven asks for a hard seasonal flower, the user accepts losing that delivery day.
+- **Flower plan:** tier 2 is a delivery stock (2 each of Blue Cosmos, Purple Cosmos, Purple Daffodil, Red Balloon, Blue Balloon, Red Pansy, Yellow Pansy) so Raven, Guria, Miranda and goblin orders go out the day they open. If Raven asks for a hard seasonal flower, the user accepts losing that delivery day.
 - **User choices:**
+  - XP food: only Pizza Margherita and Creamy Truffle Risotto (best XP per FLOWER), other dishes only for tasks. No budget for a big feast; the 60k track points come first.
   - Board dolls: decides by FLOWER cost. Week 14–20 Dec: made the Sizzle Doll, skipped the Ember Doll (~16.5 FLOWER, too expensive).
   - Fine with the current Finley orders.
 - **Mutant:** Beetle Sheep won 8 Dec. Tradeable from 1 Feb 2027, withdrawable from 1 Mar 2027; sheep produce x0.925 time. The model counts it once placed.

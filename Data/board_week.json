@@ -1,7 +1,13 @@
 {
- "fetched": "2026-12-24",
- "season": "summer",
+ "fetched": "2026-12-30",
+ "season": "autumn",
  "board": [
+  {
+   "label": "Purple Balloon Flower",
+   "category": "Flowers",
+   "tickets": 9,
+   "done": false
+  },
   {
    "label": "Red Daffodil",
    "category": "Flowers",
@@ -9,39 +15,21 @@
    "done": true
   },
   {
-   "label": "Blue Lotus",
+   "label": "Yellow Daffodil",
    "category": "Flowers",
    "tickets": 7,
-   "done": false
+   "done": true
   },
   {
-   "label": "Red Gladiolus",
-   "category": "Flowers",
-   "tickets": 6,
-   "done": false
-  },
-  {
-   "label": "White Balloon Flower",
+   "label": "Red Clover",
    "category": "Flowers",
    "tickets": 6,
    "done": true
   },
   {
-   "label": "White Pansy",
+   "label": "Blue Carnation",
    "category": "Flowers",
-   "tickets": 3,
-   "done": false
-  },
-  {
-   "label": "Mahi Mahi",
-   "category": "Other",
-   "tickets": 1,
-   "done": true
-  },
-  {
-   "label": "Horse Mackerel",
-   "category": "Other",
-   "tickets": 6,
+   "tickets": 7,
    "done": true
   },
   {
@@ -51,33 +39,45 @@
    "done": true
   },
   {
-   "label": "Tilapia",
-   "category": "Other",
-   "tickets": 2,
-   "done": true
-  },
-  {
    "label": "Halibut",
    "category": "Other",
    "tickets": 3,
    "done": true
   },
   {
-   "label": "Lobster",
+   "label": "Surgeonfish",
+   "category": "Other",
+   "tickets": 2,
+   "done": true
+  },
+  {
+   "label": "Olive Flounder",
+   "category": "Other",
+   "tickets": 7,
+   "done": true
+  },
+  {
+   "label": "Clownfish",
+   "category": "Other",
+   "tickets": 2,
+   "done": true
+  },
+  {
+   "label": "Blue Crab",
    "category": "Other",
    "tickets": 12,
    "done": true
   },
   {
-   "label": "Sea Grapes",
+   "label": "Anemone",
    "category": "Other",
-   "tickets": 20,
+   "tickets": 12,
    "done": true
   },
   {
-   "label": "Shrimp",
+   "label": "Sea Urchin",
    "category": "Other",
-   "tickets": 20,
+   "tickets": 8,
    "done": true
   },
   {
@@ -87,15 +87,15 @@
    "done": true
   },
   {
-   "label": "Warty Goblin Pumpkin",
-   "category": "Other",
-   "tickets": 4,
-   "done": true
-  },
-  {
    "label": "Adirondack Potato",
    "category": "Other",
    "tickets": 6,
+   "done": true
+  },
+  {
+   "label": "Warty Goblin Pumpkin",
+   "category": "Other",
+   "tickets": 4,
    "done": true
   },
   {
@@ -107,13 +107,31 @@
   {
    "label": "Obsidian",
    "category": "Other",
-   "tickets": 40,
+   "tickets": 45,
    "done": true
   },
   {
    "label": "Obsidian",
    "category": "Other",
-   "tickets": 40,
+   "tickets": 30,
+   "done": false
+  },
+  {
+   "label": "Juicy Doll",
+   "category": "Other",
+   "tickets": 15,
+   "done": true
+  },
+  {
+   "label": "Lumber Doll",
+   "category": "Other",
+   "tickets": 15,
+   "done": true
+  },
+  {
+   "label": "Sizzle Doll",
+   "category": "Other",
+   "tickets": 20,
    "done": false
   },
   {
@@ -123,28 +141,10 @@
    "done": true
   },
   {
-   "label": "Crude Doll",
+   "label": "Ember Doll",
    "category": "Other",
    "tickets": 30,
-   "done": true
-  },
-  {
-   "label": "Buzz Doll",
-   "category": "Other",
-   "tickets": 25,
-   "done": true
-  },
-  {
-   "label": "Harvest Doll",
-   "category": "Other",
-   "tickets": 15,
-   "done": true
-  },
-  {
-   "label": "Gilded Doll",
-   "category": "Other",
-   "tickets": 20,
-   "done": true
+   "done": false
   },
   {
    "label": "Giant Orange",
@@ -162,7 +162,7 @@
    "label": "Giant Apple",
    "category": "Other",
    "tickets": 14,
-   "done": false
+   "done": true
   }
  ]
 }
