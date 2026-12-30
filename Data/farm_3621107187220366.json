@@ -1,7 +1,7 @@
 {
  "farm_id": 3621107187220366,
  "source": "https://api.sunflower-land.com/community/farms/3621107187220366",
- "fetched": "2026-12-30 18:57",
+ "fetched": "2026-12-30 19:14",
  "skills": {
   "Efficient Feeding": 1,
   "Restless Animals": 2,
@@ -1770,5 +1770,5 @@
  ],
  "pet_goal_reached": false,
  "pet_qualifies": false,
- "weeks_played": 21.996174052662926
+ "weeks_played": 21.99786465410868
 }
