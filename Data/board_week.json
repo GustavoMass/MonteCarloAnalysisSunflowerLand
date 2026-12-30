@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-30",
  "season": "autumn",
  "board": [
   {
@@ -108,7 +108,7 @@
    "label": "Obsidian",
    "category": "Other",
    "tickets": 45,
-   "done": false
+   "done": true
   },
   {
    "label": "Obsidian",
@@ -126,7 +126,7 @@
    "label": "Lumber Doll",
    "category": "Other",
    "tickets": 15,
-   "done": false
+   "done": true
   },
   {
    "label": "Sizzle Doll",
