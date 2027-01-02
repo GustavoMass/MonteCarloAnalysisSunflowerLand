@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "season": "autumn",
  "board": [
   {
@@ -132,7 +132,7 @@
    "label": "Sizzle Doll",
    "category": "Other",
    "tickets": 20,
-   "done": false
+   "done": true
   },
   {
    "label": "Moo Doll",
